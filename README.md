@@ -259,14 +259,6 @@ Micropayment infrastructure that lets AI agents pay for x402 enabled APIs on Alg
 </tr>
 </table>
 
-<h3 align="center">🐍 2026 Contribution Snake</h3>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DarshanKrishna-DK/DarshanKrishna-DK/output/github-contribution-grid-snake-dark.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/DarshanKrishna-DK/DarshanKrishna-DK/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
-</p>
-
 <img src="https://raw.githubusercontent.com/DarshanKrishna-DK/DarshanKrishna-DK/main/assets/divider.svg" width="100%" alt=""/>
 
 <!-- ==================== CONNECT ==================== -->
