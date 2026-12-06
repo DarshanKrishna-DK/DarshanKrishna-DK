@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" fill="none" role="img" aria-label="KrowdKraft community stats">
+<defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b35"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<style>
+.run{stroke-dasharray:170 830;animation:run 5s linear infinite}
+@keyframes run{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+.num{font:800 56px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#fff}
+.lab{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9aa4b2;letter-spacing:2px}
+.dot{animation:dot 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.d2{animation-delay:.2s}.d3{animation-delay:.4s}
+@keyframes dot{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.blink{animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.ring{animation:ring 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.r2{animation-delay:1.2s}
+@keyframes ring{0%{transform:scale(.6);opacity:1}100%{transform:scale(3.2);opacity:0}}
+</style>
+<g transform="translate(24 10)"><rect width="301.3333333333333" height="170" rx="22" fill="#14141f"/><rect width="301.3333333333333" height="170" rx="22" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="2"/><rect class="run" style="animation-delay:0s" pathLength="1000" width="301.3333333333333" height="170" rx="22" stroke="url(#ac)" stroke-width="3" stroke-linecap="round"/><circle class="dot" cx="126.66666666666666" cy="46" r="7" fill="#ff6b35"/><circle class="dot d2" cx="150.66666666666666" cy="40" r="9" fill="#8b5cf6"/><circle class="dot d3" cx="174.66666666666666" cy="46" r="7" fill="#ff6b35"/><path d="M116.66666666666666 66 q10 -12 20 0 M138.66666666666666 68 q12 -16 24 0 M164.66666666666666 66 q10 -12 20 0" stroke="#ff6b35" stroke-width="3" stroke-linecap="round" fill="none"/><text class="num" x="150.66666666666666" y="118" text-anchor="middle">1,600+</text><text class="lab" x="150.66666666666666" y="148" text-anchor="middle">COMMUNITY MEMBERS</text></g>
+<g transform="translate(349.3333333333333 10)"><rect width="301.3333333333333" height="170" rx="22" fill="#14141f"/><rect width="301.3333333333333" height="170" rx="22" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="2"/><rect class="run" style="animation-delay:0.8s" pathLength="1000" width="301.3333333333333" height="170" rx="22" stroke="url(#ac)" stroke-width="3" stroke-linecap="round"/><rect x="133.66666666666666" y="30" width="34" height="34" rx="7" stroke="#ff6b35" stroke-width="3" fill="none"/><path d="M133.66666666666666 42 H167.66666666666666 M142.66666666666666 24 V34 M158.66666666666666 24 V34" stroke="#ff6b35" stroke-width="3" stroke-linecap="round"/><circle class="blink" cx="150.66666666666666" cy="53" r="4" fill="#8b5cf6"/><text class="num" x="150.66666666666666" y="118" text-anchor="middle">30+</text><text class="lab" x="150.66666666666666" y="148" text-anchor="middle">EVENTS ORGANIZED</text></g>
+<g transform="translate(674.6666666666666 10)"><rect width="301.3333333333333" height="170" rx="22" fill="#14141f"/><rect width="301.3333333333333" height="170" rx="22" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="2"/><rect class="run" style="animation-delay:1.6s" pathLength="1000" width="301.3333333333333" height="170" rx="22" stroke="url(#ac)" stroke-width="3" stroke-linecap="round"/><circle cx="150.66666666666666" cy="46" r="6" fill="#8b5cf6"/><circle class="ring" cx="150.66666666666666" cy="46" r="9" stroke="#ff6b35" stroke-width="2.5" fill="none"/><circle class="ring r2" cx="150.66666666666666" cy="46" r="9" stroke="#ff6b35" stroke-width="2.5" fill="none"/><text class="num" x="150.66666666666666" y="118" text-anchor="middle">5,000+</text><text class="lab" x="150.66666666666666" y="148" text-anchor="middle">DEVELOPERS REACHED</text></g>
+</svg>
