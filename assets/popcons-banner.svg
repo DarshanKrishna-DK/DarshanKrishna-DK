@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Popcons</title>
+  <desc id="d">Popcons, animated icons your AI agent installs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0d14"/>
+      <stop offset="1" stop-color="#1c1738"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f84ff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+  <style>
+    .float { animation: float 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .spin { animation: spin 5s linear infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .pulse { animation: pulse 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.28); } }
+    .wave { animation: wave 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 0%; }
+    @keyframes wave { 0%, 100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+    .draw { stroke-dasharray: 40; animation: draw 2.4s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 40; } 45%, 100% { stroke-dashoffset: 0; } }
+    .dot { animation: dot 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes dot { 0%, 100% { transform: translateY(0); opacity: 0.5; } 50% { transform: translateY(-9px); opacity: 1; } }
+    .glow { animation: glow 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes glow { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.15); } }
+    .twinkle { animation: twinkle 2.6s ease-in-out infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.15; } 50% { opacity: 0.9; } }
+    .scan { animation: scan 4s linear infinite; }
+    @keyframes scan { 0% { transform: translateX(-200px); } 100% { transform: translateX(1000px); } }
+    .name { font: 800 64px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .tag { font: 500 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #c9d1d9; }
+    .chip { font: 600 14px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #e6e6ff; }
+  </style>
+
+  <rect width="1000" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1000" height="340" rx="24" fill="url(#dots)"/>
+  <circle class="glow" cx="140" cy="170" r="130" fill="#8f84ff" filter="url(#blur)"/>
+  <circle class="glow" cx="860" cy="260" r="110" fill="#22d3ee" filter="url(#blur)"/>
+  <rect class="scan" x="0" y="0" width="3" height="340" fill="url(#g)" opacity="0.35"/>
+
+  <circle class="twinkle" cx="560" cy="40" r="2.2" fill="#8f84ff"/>
+  <circle class="twinkle" cx="640" cy="300" r="2" fill="#22d3ee" style="animation-delay:0.8s"/>
+  <circle class="twinkle" cx="40" cy="300" r="2" fill="#ffffff" style="animation-delay:1.4s"/>
+  <circle class="twinkle" cx="660" cy="60" r="1.8" fill="#ffffff" style="animation-delay:2s"/>
+
+  <!-- Popcons logo -->
+  <g class="float">
+    <g transform="translate(50 95) scale(4.375)">
+      <rect width="32" height="32" rx="9" fill="#17171c"/>
+      <path d="M11 25V12.5" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+      <circle cx="16.5" cy="13" r="5.5" fill="none" stroke="#8f84ff" stroke-width="2.6"/>
+      <circle cx="24.5" cy="7.5" r="1.8" fill="#8f84ff"/>
+    </g>
+  </g>
+  <rect x="50" y="95" width="140" height="140" rx="39" fill="none" stroke="url(#g)" stroke-width="2" opacity="0.7"/>
+
+  <!-- Wordmark -->
+  <text class="name" x="225" y="150">popcons<tspan fill="#8f84ff">.dev</tspan></text>
+  <text class="tag" x="227" y="192">Animated icons your AI agent installs.</text>
+
+  <g>
+    <rect x="227" y="222" width="130" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#8f84ff" stroke-opacity="0.5"/>
+    <text class="chip" x="292" y="245" text-anchor="middle">800+ icons</text>
+    <rect x="369" y="222" width="180" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text class="chip" x="459" y="245" text-anchor="middle">550+ components</text>
+    <rect x="561" y="222" width="150" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#8f84ff" stroke-opacity="0.5"/>
+    <text class="chip" x="636" y="245" text-anchor="middle">MCP and CLI</text>
+  </g>
+
+  <!-- Animated icon tiles -->
+  <g>
+    <rect x="742" y="40" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(777 75)"><circle class="spin" r="14" stroke="#8f84ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="62 26"/></g>
+
+    <rect x="826" y="40" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(861 77)"><path class="pulse" d="M0 12 C-20 -2 -12 -20 0 -9 C12 -20 20 -2 0 12Z" fill="#f472b6"/></g>
+
+    <rect x="910" y="40" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(945 62)"><g class="wave"><path d="M-11 18 H11 L9 3 C9 -10 -9 -10 -9 3 Z" fill="#fbbf24"/></g><circle cx="0" cy="23" r="3" fill="#fbbf24"/></g>
+
+    <rect x="742" y="124" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(777 159)"><circle r="15" stroke="#34d399" stroke-width="3" fill="none" opacity="0.4"/><path class="draw" d="M-8 0 L-2 6 L9 -6" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+    <rect x="826" y="124" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(861 160)"><path class="spin" d="M0 -16 L4.7 -5 L16 -4.5 L7.2 3 L10 14.5 L0 8.2 L-10 14.5 L-7.2 3 L-16 -4.5 L-4.7 -5Z" fill="#22d3ee"/></g>
+
+    <rect x="910" y="124" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(945 162)"><circle class="dot" cx="-13" cy="0" r="4.5" fill="#8f84ff"/><circle class="dot" cx="0" cy="0" r="4.5" fill="#8f84ff" style="animation-delay:0.2s"/><circle class="dot" cx="13" cy="0" r="4.5" fill="#8f84ff" style="animation-delay:0.4s"/></g>
+
+    <rect x="742" y="208" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(777 243)"><rect class="pulse" x="-14" y="-10" width="28" height="20" rx="4" stroke="#fb923c" stroke-width="3" fill="none"/><path d="M-14 -6 L0 4 L14 -6" stroke="#fb923c" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+
+    <rect x="826" y="208" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(861 243)"><g class="float"><path d="M-6 -16 L-6 0 L-14 0 L0 16 L14 0 L6 0 L6 -16Z" fill="#60a5fa"/></g></g>
+
+    <rect x="910" y="208" width="70" height="70" rx="18" fill="#17171c" stroke="#ffffff" stroke-opacity="0.1"/>
+    <g transform="translate(945 243)"><circle class="pulse" r="5" fill="#f87171"/><circle class="spin" r="16" stroke="#f87171" stroke-width="2" stroke-dasharray="4 8" fill="none"/></g>
+  </g>
+
+  <rect x="50" y="300" width="900" height="3" rx="1.5" fill="url(#g)" opacity="0.5"/>
+</svg>
