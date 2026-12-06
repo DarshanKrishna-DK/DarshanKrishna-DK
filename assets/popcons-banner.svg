@@ -53,7 +53,7 @@
   <circle class="twinkle" cx="660" cy="60" r="1.8" fill="#ffffff" style="animation-delay:2s"/>
 
   <!-- Popcons logo -->
-  <g class="float">
+  <g>
     <g transform="translate(50 95) scale(4.375)">
       <rect width="32" height="32" rx="9" fill="#17171c"/>
       <path d="M11 25V12.5" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" fill="none"/>
