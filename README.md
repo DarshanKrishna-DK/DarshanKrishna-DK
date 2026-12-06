@@ -57,7 +57,7 @@ By day, I work as a Data Analyst at **JLL Technologies**, building data quality 
 </td>
 <td width="35%" align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd4ff-0f55-4a06-9b47-81e2c17cd69c.gif" width="220" alt="Developer animation"/>
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="220" alt="Developer animation"/>
 
 <br/>
 
@@ -418,16 +418,16 @@ Hackathons Mentored
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DarshanKrishna-DK&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101018&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=DarshanKrishna-DK&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101018&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
 <img width="49%" src="https://streak-stats.demolab.com?user=DarshanKrishna-DK&theme=tokyonight&hide_border=true&background=101018&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
 
 <br/>
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarshanKrishna-DK&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=101018&title_color=A78BFA&text_color=C9D1D9" alt="Most used languages"/>
+<img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DarshanKrishna-DK&theme=tokyonight" alt="Most used languages"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DarshanKrishna-DK&bg_color=101018&color=A78BFA&line=22D3EE&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true" width="100%" alt="Contribution graph"/>
+<img src="https://ghchart.rshah.org/8B5CF6/DarshanKrishna-DK" width="90%" alt="Contribution graph"/>
 
 </div>
 
