@@ -148,7 +148,6 @@ Micropayment infrastructure that lets AI agents pay for x402 enabled APIs on Alg
 ## 🎤 DevRel and Community
 
 <div align="center">
-<h3>🌱 KrowdKraft, the community I founded</h3>
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=85&color=0:101018,50:312E81,100:101018&text=KROWDKRAFT&fontSize=30&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="KrowdKraft"/>
 <br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&height=30&lines=Where+what+is+becomes+look+what+I+made.;Building+communities%2C+not+just+code.;Learn+together.+Build+together.+Share+together." alt="KrowdKraft tagline"/>
