@@ -11,10 +11,11 @@
 <br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=40&lines=Solo+Entrepreneur;Data+Analyst+at+JLL+Technologies;Community+Builder;DevRel+Enthusiast;Developer+%26+Tech+Explorer;Building+Popcons.dev" alt="Typing animation"/>
 <br/>
-<a href="https://popcons.dev"><img src="https://img.shields.io/badge/POPCONS.DEV-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Popcons"/></a>
+<a href="https://x.com/cryptech_dk"><img src="https://img.shields.io/badge/FOLLOW_ON_X-101018?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://www.linkedin.com/in/darshan-krishna-dk"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://medium.com/@cryptech_dk"><img src="https://img.shields.io/badge/READ_ON_MEDIUM-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
 <a href="https://darshan-krishna-dk.me"><img src="https://img.shields.io/badge/PORTFOLIO-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=101018" alt="Portfolio"/></a>
-<a href="https://x.com/cryptech_dk"><img src="https://img.shields.io/badge/X-101018?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://www.linkedin.com/in/darshan-krishna-dk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://popcons.dev"><img src="https://img.shields.io/badge/POPCONS.DEV-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Popcons"/></a>
 </div>
 
 <img src="https://raw.githubusercontent.com/DarshanKrishna-DK/DarshanKrishna-DK/main/assets/divider.svg" width="100%" alt=""/>
