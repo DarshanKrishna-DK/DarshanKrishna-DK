@@ -9,7 +9,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=180&section=header&text=Darshan%20Krishna%20N&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Building%20products.%20Connecting%20people.&descSize=16&descAlignY=58" width="100%" alt="Darshan Krishna N"/>
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=40&lines=Solo+Entrepreneur;Data+Analyst+at+JLL+Technologies;Community+Builder;DevRel+Enthusiast;Developer+%26+Tech+Explorer;Building+Popcons.dev" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=40&lines=Solo+Entrepreneur;Data+Engineer+at+JLL+Technologies;Community+Builder;DevRel+Enthusiast;Developer+%26+Tech+Explorer;Building+Popcons.dev" alt="Typing animation"/>
 <br/>
 <a href="https://x.com/cryptech_dk"><img src="https://img.shields.io/badge/FOLLOW_ON_X-101018?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://www.linkedin.com/in/darshan-krishna-dk"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -28,7 +28,7 @@
 <tr>
 <td width="65%" valign="top">
 <h3>Hey, I am Darshan</h3>
-<p>I am a <b>Data Analyst at JLL Technologies</b>, a solo entrepreneur, a community builder and a DevRel enthusiast based in Bengaluru, India.</p>
+<p>I am a <b>Data Engineer at JLL Technologies</b>, a solo entrepreneur, a community builder and a DevRel enthusiast based in Bengaluru, India.</p>
 <p>I love working at the meeting point of <b>technology, community and creativity</b>. From AI agents and developer tools to voice-first apps and decentralized payments, I keep exploring what software can do for people.</p>
 <p>At JLL, I build data quality workflows and agentic automations. After hours, I ship my own products and help developers grow through the community I founded.</p>
 </td>
@@ -41,7 +41,7 @@
 ~~~yaml
 profile:
   name: Darshan Krishna N
-  day_job: Data Analyst at JLL Technologies
+  day_job: Data Engineer at JLL Technologies
   roles: [Solo Entrepreneur, Community Builder, DevRel Enthusiast, Developer and Tech Explorer]
   home_base: Bengaluru, India
   community: KrowdKraft (1,600+ members)
