@@ -33,7 +33,7 @@
 <p>At JLL, I build data quality workflows and agentic automations. After hours, I ship my own products and help developers grow through the community I founded.</p>
 </td>
 <td width="35%" align="center">
-<a href="https://get-hatchling.com"><img src="https://get-hatchling.com/readme/8e9804fa-3c41-400e-bfa0-180af99d3046.svg?github=DarshanKrishna-DK&size=220" width="220" alt="Blink, my Hatchling mascot, reacting to my GitHub activity"/></a>
+<a href="https://get-hatchling.com"><img src="assets/jett-hatchling.svg" width="220" alt="Jett, my Hatchling mascot"/></a>
 </td>
 </tr>
 </table>
